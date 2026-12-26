@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ideal-10000-iphone-v1';
+const CACHE_NAME = 'ideal-10000-iphone-v2';
 const APP_FILES = [
   './',
   './index.html',
