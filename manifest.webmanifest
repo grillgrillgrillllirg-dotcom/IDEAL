@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "IDEAL — English Vocabulary",
+  "name": "IDEAL — English & French Vocabulary",
   "short_name": "IDEAL",
-  "description": "10,000語を収録した英語語彙学習アプリ",
+  "description": "英語10,000語とフランス語CEFR A1〜B2語彙を収録した語彙学習アプリ",
   "lang": "ja",
   "start_url": "./index.html",
   "scope": "./",
